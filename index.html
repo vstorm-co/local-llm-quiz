@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz: Is Your Friend Secretly a Local Model Enthusiast? 🦙</title>
+  <meta name="description" content="They said they bought the GPU for gaming. Twelve questions to find out whether your friend runs AI models on their own hardware, and what to do about it.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Is Your Friend Secretly a Local Model Enthusiast? 🦙">
+  <meta property="og:description" content="They said the GPU was for gaming. Take the 12-question quiz and find out.">
+  <meta property="og:image" content="https://vstorm-co.github.io/local-llm-quiz/og.png">
+  <meta property="og:url" content="https://vstorm-co.github.io/local-llm-quiz/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦙</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">quiz<span>time</span>!</a>
+    <nav class="cats" aria-label="Categories">
+      <span>Relationships</span><span>Tech</span><span class="hot">Personality</span><span>Hardware</span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" id="intro">
+      <p class="stickers"><span class="sticker pink">QUIZ</span><span class="sticker yellow">🔥 Trending in tech</span><span class="sticker blue">12 questions · 2 min</span></p>
+      <h1>Is your friend secretly a <mark>local model enthusiast</mark>?</h1>
+      <p class="lede">They said the graphics card was “for gaming”. They say “it runs locally” the way other people say “I’m fine”. Their laptop fan sounds like a hair dryer and they won’t tell you why. Answer twelve questions about them and we’ll tell you how deep they are, and how to love them anyway.</p>
+      <div class="emoji-collage" aria-hidden="true"><span>🦙</span><span>🔥</span><span>💻</span><span>⚡</span><span>🧠</span></div>
+      <button class="cta" id="start" type="button">Start the quiz →</button>
+      <p class="fine">No sign-up, no tracking. Your answers stay in this browser tab, which your friend would respect.</p>
+    </section>
+
+    <section class="quiz" id="quiz" hidden>
+      <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+      <p class="counter" id="counter"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <div class="answers" id="answers"></div>
+      <button class="back" id="back" type="button">← Back</button>
+    </section>
+
+    <section class="result" id="result" hidden aria-live="polite">
+      <p class="stickers"><span class="sticker pink">YOUR RESULT</span></p>
+      <div class="result-card">
+        <div class="result-emoji" id="r-emoji"></div>
+        <p class="result-kicker">Your friend is…</p>
+        <h2 id="r-title"></h2>
+        <div class="meter" aria-hidden="true"><i id="r-meter"></i></div>
+        <p class="meter-label" id="r-score"></p>
+        <p class="result-body" id="r-body"></p>
+      </div>
+
+      <div class="panel" id="r-clues-wrap">
+        <h3>🕵️ What gave them away</h3>
+        <ul id="r-clues"></ul>
+      </div>
+
+      <div class="panel tips">
+        <h3>💡 How to handle your friend</h3>
+        <ol id="r-tips"></ol>
+      </div>
+
+      <div class="share">
+        <button class="cta" id="share" type="button">Share your result</button>
+        <a class="cta ghost" id="tweet" target="_blank" rel="noopener">Post on X</a>
+        <button class="cta ghost" id="again" type="button">Take it again</button>
+      </div>
+      <p class="copied" id="copied" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made by <a href="https://vstorm.co" target="_blank" rel="noopener">Vstorm</a>, who also run agents on local models in <a href="https://agenticos.co" target="_blank" rel="noopener">AgenticOS</a>. Source on <a href="https://github.com/vstorm-co/local-llm-quiz" target="_blank" rel="noopener">GitHub</a>.</p>
+  </footer>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
